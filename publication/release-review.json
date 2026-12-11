@@ -1,0 +1,27 @@
+{
+  "work": "Osteosarcoma Therapeutic Hypotheses — Open Machine-Readable Research",
+  "repository": "https://github.com/EduLinked-coder/Osteosarcoma-Therapeutic-Hypotheses-Open-Machine-Readable-Research",
+  "source_commit": "10c117e8529110938397036c566910d8324e0348",
+  "state": "draft_review",
+  "release_approved": false,
+  "source_references": [
+    {
+      "label": "Researcher quickstart",
+      "path": "docs/quickstart.md"
+    },
+    {
+      "label": "Accessible projections",
+      "path": "docs/accessibility-projection.md"
+    },
+    {
+      "label": "Publication lifecycle",
+      "path": "docs/publication-lifecycle.md"
+    },
+    {
+      "label": "Canonical repository manifest",
+      "path": "repository-manifest.json"
+    }
+  ],
+  "rights_scope": "Confirm attribution for the public collection and its licence scope. Follow each external source’s terms for third-party evidence.",
+  "release_conditions": "Use the existing public-safe handoff and scientific review route for any new research object. Confirm repository-level author credit and rights before creating release metadata."
+}
